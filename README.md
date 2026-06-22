@@ -101,6 +101,3 @@ On the next run, `Bank.loadFromFile()` reads this file and reconstructs each acc
 - [ ] Add interest calculation for Savings Accounts (the field already exists, just unused so far)
 - [ ] GUI version using JavaFX or Swing
 
-## 👤 Author
-
-Ananya — 2nd Year B.Tech CSE, ITER, SOA University
